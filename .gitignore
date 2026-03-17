@@ -1,0 +1,11 @@
+target/
+*.jar
+*.war
+.idea/
+*.iml
+logs/
+*.log
+/var/log/nginx/*.log
+*.properties.bak
+*.swp
+*.tmp

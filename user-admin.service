@@ -1,0 +1,14 @@
+[Unit]
+Description=User Admin Platform Service
+After=network.target mysql.service
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/fangtang268/user-admin-platform
+ExecStart=/usr/bin/java -jar /home/fangtang268/user-admin-platform/user-admin.jar
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/fangtang268/user-admin-platform/logs/app.log
+StandardError=append:/home/fangtang268/user-admin-platform/logs/error.log
+[Install]
+WantedBy=multi-user.target
